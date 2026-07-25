@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-cinzel: 'Cinzel', serif;
+    --color-gold: #C5A059;
+    --color-gold-light: #DFBF7A;
+    --color-bg-dark: #0A0A0A;
+    --color-card-dark: #111111;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0A0A0A;
+    color: #E5E5E5;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-serif-title {
+    font-family: var(--font-serif);
+  }
+
+  .font-cinzel-heading {
+    font-family: var(--font-cinzel);
+  }
+}
+
+/* Luxury Gold & Metallic Gradients */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #F5E6C5 0%, #C5A059 50%, #9E7B38 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-silver-gradient {
+  background: linear-gradient(135deg, #FFFFFF 0%, #C0C0C0 50%, #E8E8E8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #C5A059 0%, #DFBF7A 50%, #9E7B38 100%);
+}
+
+.bg-gold-shimmer {
+  background: linear-gradient(90deg, rgba(197,160,89,0.08) 0%, rgba(197,160,89,0.28) 50%, rgba(197,160,89,0.08) 100%);
+  background-size: 200% 100%;
+  animation: shimmer 3s infinite linear;
+}
+
+.border-gold-subtle {
+  border-color: rgba(197, 160, 89, 0.25);
+}
+
+.border-gold-glow {
+  border-color: rgba(197, 160, 89, 0.5);
+  box-shadow: 0 0 20px rgba(197, 160, 89, 0.12);
+}
+
+.bg-dark-card {
+  background: #111111;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.bg-radial-gold {
+  background: radial-gradient(circle at center, rgba(197, 160, 89, 0.12) 0%, transparent 70%);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+::-webkit-scrollbar-thumb {
+  background: #222225;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A059;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* Subtle glowing pulse */
+@keyframes goldPulse {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.03); }
+}
+
+.animate-gold-pulse {
+  animation: goldPulse 4s infinite ease-in-out;
+}
+

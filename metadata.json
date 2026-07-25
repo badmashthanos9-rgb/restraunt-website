@@ -1,0 +1,6 @@
+{
+  "name": "ÉTOILE - Modern Fine Dining",
+  "description": "Ultra-premium fine dining restaurant experience featuring Michelin-starred tasting menus, online table reservation engine, sommelier wine vault, interactive gallery, and executive chef story.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
